@@ -1,8 +1,18 @@
 # @everapi/screenshotbase-js
 
+[![npm version](https://img.shields.io/npm/v/%40everapi%2Fscreenshotbase-js.svg)](https://www.npmjs.com/package/@everapi/screenshotbase-js) [![license](https://img.shields.io/badge/license-MIT-green.svg)](./LICENSE)
+
 screenshotbase-js: JS Website Screenshot Client
 
 This package is a JavaScript wrapper for screenshotbase.com that aims to make usage of the API as easy as possible in your project.
+
+- Repository: https://github.com/everapihq/screenshotbase-js
+- Docs: https://screenshotbase.com
+
+## Documentation
+
+- Full API and SDK docs: https://screenshotbase.com
+- Get your API key and start for free: https://screenshotbase.com
 
 ## Installation
 
